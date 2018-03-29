@@ -1,1 +1,1 @@
-Welcome to the Apertr wiki!
+<a href="https://github.com/Eractus/Apertr/wiki">Apertr Live<a>
