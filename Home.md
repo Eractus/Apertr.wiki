@@ -1,4 +1,4 @@
-<h3>Welcome to the Apertr wiki!</h3>
+<p>Welcome to the Apertr wiki!<p>
 
 <h1>Apertr Design Documents</h1>
 
