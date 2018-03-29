@@ -11,34 +11,29 @@ Apertr is a clone of the popular Flickr app that allows photographers of all ski
   <li>Features like creating albums, uploading photos, and commenting on photos are unavailable unless logged in.</li>
 </ul>
 
-<h2>2) Production README</h2>
+<h3>2) Production README</h3>
 
-<h2>3) Hosting on Heroku</h2>
+<h3>3) Hosting on Heroku</h3>
 
-<h2>4) Photos</h2>
+<h3>4) Photos</h3>
 <ul>
-  <li></li>
-  <li></li>
-  <li></li>
+  <li>Users can view a collage of photos.</li>
+  <li>When logged in, users can upload or remove their own photos.</li>
 </ul>
 
-<h2>5) Albums</h2>
+<h3>5) Albums</h3>
 <ul>
-  <li></li>
-  <li></li>
-  <li></li>
+  <li>Users can view photos within an album.</li>
+  <li>When logged in, users can create albums and upload/delete photos to them.</li>
 </ul>
 
-<h2>6) Comments</h2>
+<h3>6) Comments</h3>
 <ul>
-  <li></li>
-  <li></li>
-  <li></li>
+  <li>Users can view comments made on photos.</li>
+  <li>When logged in, users can leave comments on photos.</li>
 </ul>
-********
-<h2>7) Tags</h2>
+
+<h3>7) Tags</h3>
 <ul>
-  <li></li>
-  <li></li>
-  <li></li>
+  <li>Users can search for photos based on key words.</li>
 </ul>
