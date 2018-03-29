@@ -1,3 +1,5 @@
+<h1>MVP List
+
 <p>
 Apertr is a clone of the popular Flickr app that allows photographers of all skill levels to create albums, upload photos, and share their opinions about other fellow enthusiasts' work.
 </p>
@@ -8,7 +10,7 @@ Apertr is a clone of the popular Flickr app that allows photographers of all ski
   <li>A demo login is available for users to try the site.</li>
   <li>Features like creating albums, uploading photos, and commenting on photos are unavailable unless logged in.</li>
 </ul>
-
+<br>
 <h2>2) Production README</h2>
 
 <h2>3) Hosting on Heroku</h2>
