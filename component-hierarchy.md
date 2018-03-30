@@ -5,7 +5,9 @@
   <li>App</li>
     <ul>
       <li>NavBar</li>
-      <li>MainPage (all other Components are rendered</li>
+      <li>MainPage (all other Components are rendered inside here</li>
       <li>Footer</li>
     </ul>
 </ul>
+
+![](https://imgur.com/a/jabq4)
