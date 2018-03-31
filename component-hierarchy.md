@@ -14,7 +14,7 @@
 
 ![alt text](https://imgur.com/cG5P1G9.png)
 
-![alt text](https://imgur.com/CSCOyyo.png)
+![alt text](https://imgur.com/VJbNg5f.png)
 
 ![alt text](https://imgur.com/CSCOyyo.png)
 
