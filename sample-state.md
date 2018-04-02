@@ -7,16 +7,19 @@
       1: {
         id: 1,
         userId: 8,
+        albumId: 5,
         imgUrl: "http://somesite.com/somepath/somephoto.png"
       },
       2: {
         id: 2,
         userId: 18,
+        albumId: 5,
         imgUrl: "http://someothersite.com/someotherpath/someotherphoto.png"
       },
       3: {
         id: 3,
         userId: 118,
+        albumId: 5,
         imgUrl: "http://yetanothersite.com/yetanotherpath/yetanotherphoto.png"
       }
     },
