@@ -6,7 +6,7 @@
 </ul>
 
 <h2>API Endpoints</h2>
-<h3>**users**</h3>
+<h3>users</h3>
 <ul>
   <li>GET /api/users - returns user info of selected photo as well as for the User Search feature</li>
   <li>POST /api/users - sign up</li>
