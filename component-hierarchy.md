@@ -13,7 +13,17 @@
     </ul>
 </ul>
 
+<h2>Splash/landing page</h2>
 ![alt text](https://imgur.com/CSCOyyo.png)
+
+<h2>Session</h2>
+<ul>
+  <li>SessionFormContainer and SessionForm</li>
+  <ul>
+    <li>Route: /#/login and /#/signup</li>
+    <li>State: errors.login</li>
+  </ul>
+</ul>
 
 ![alt text](https://imgur.com/cG5P1G9.png)
 
