@@ -11,30 +11,30 @@
   <li>GET /api/users - returns user info of selected photo as well as for the User Search feature</li>
   <li>POST /api/users - sign up</li>
 </ul>
-<h3>**session**</h3>
+<h3>session</h3>
 <ul>
   <li>POST /api/session - log in</li>
   <li>DELETE /api/session - log out</li>
 </ul>
-<h3>**photos**</h3>
+<h3>photos</h3>
 <ul>
   <li>GET /api/photos - returns relevant photos (based on data/params)</li>
   <li>GET /api/photos/:id - returns a photo</li>
   <li>POST /api/photos - uploads a photo</li>
   <li>DELETE /api/photos/:id - remove a photo</li>
 </ul>
-<h3>**albums**</h3>
+<h3>albums</h3>
 <ul>
   <li>GET /api/albums/:id - returns an album</li>
   <li>POST /api/albums - create an album</li>
   <li>DELETE /api/albums/:id - remove an album</li>
 </ul>
-<h3>**comments**</h3>
+<h3>comments</h3>
 <ul>
   <li>POST /api/photos/:photo_id/comments - add a comment</li>
   <li>DELETE /api/photos/:photo_id/comments - remove a comment</li>
 </ul>
-<h3>**tags**</h3>
+<h3>tags</h3>
 <ul>
   <li>POST /api/photos/:photo_id/tags - add a tag</li>
   <li>DELETE /api/photos/:photo_id/tags - remove a tag</li>
