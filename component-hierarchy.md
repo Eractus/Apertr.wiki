@@ -16,7 +16,6 @@
 <h2>Splash/landing page</h2>
 
 ![alt text](https://imgur.com/CSCOyyo.png)
-
 <h2>Session</h2>
 <ul>
   <li>SessionFormContainer and SessionForm</li>
