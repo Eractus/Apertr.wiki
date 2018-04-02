@@ -23,6 +23,11 @@
     <td>not null, indexed, unique</td>
   </tr>
   <tr>
+    <td>profile_pic_url</td>
+    <td>string</td>
+    <td>not null</td>
+  </tr>
+  <tr>
     <td>password_digest</td>
     <td>string</td>
     <td>not null</td>
@@ -31,5 +36,15 @@
     <td>session token</td>
     <td>string</td>
     <td>not null, indexed, unique</td>
+  </tr>
+  <tr>
+    <td>created_at</td>
+    <td>datetime</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>updated_at</td>
+    <td>datetime</td>
+    <td>not null</td>
   </tr>
 </table>
