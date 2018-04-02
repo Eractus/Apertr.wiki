@@ -20,7 +20,7 @@
 <ul>
   <li>GET /api/photos - returns relevant photos (based on data/params)</li>
   <li>GET /api/photos/:id - returns a photo</li>
-  <li>POST /api/photos - uploads a photo</li>
+  <li>POST /api/photos - creates a photo</li>
   <li>DELETE /api/photos/:id - remove a photo</li>
 </ul>
 <h3>albums</h3>
@@ -38,4 +38,19 @@
 <ul>
   <li>POST /api/photos/:photo_id/tags - add a tag</li>
   <li>DELETE /api/photos/:photo_id/tags - remove a tag</li>
+</ul>
+
+<hr>
+
+<h2>Frontend Routes</h2>
+<ul>
+  <li>/ - splash page</li>
+  <li>/login</li>
+  <li>/signup</li>
+  <li>/explore - recent photos</li>
+  <li>/users/:userId - user profile</li>
+  <li>/photos/new - upload new photo</li>
+  <li>/photos/:photoId - photo show</li>
+  <li>/albums/new - create new album</li>
+  <li>/albums/:albumId - album show</li>
 </ul>
