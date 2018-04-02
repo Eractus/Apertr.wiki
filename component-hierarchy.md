@@ -28,11 +28,17 @@
 
 ![alt text](https://imgur.com/cG5P1G9.png)
 
+<h2>User</h2>
+
 ![alt text](https://imgur.com/VJbNg5f.png)
+
+<h2>Photos&Tags</h2>
 
 ![alt text](https://imgur.com/rC7Tzbs.png)
 
 ![alt text](https://imgur.com/XjX0yXy.png)
+
+<h2>Album</h2>
 
 ![alt text](https://imgur.com/mhIU0cg.png)
 
