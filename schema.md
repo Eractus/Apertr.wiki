@@ -17,4 +17,19 @@
     <td>string</td>
     <td>not null, indexed</td>
   </tr>
+  <tr>
+    <td>email</td>
+    <td>string</td>
+    <td>not null, indexed, unique</td>
+  </tr>
+  <tr>
+    <td>password_digest</td>
+    <td>string</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>session token</td>
+    <td>string</td>
+    <td>not null, indexed, unique</td>
+  </tr>
 </table>
