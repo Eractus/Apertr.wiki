@@ -111,3 +111,61 @@
     <td>not null</td>
   </tr>
 </table>
+
+<h2>tags</h2>
+<table>
+  <tr>
+    <th>column name</th>
+    <th>data type</th>
+    <th>details</th>
+  </tr>
+  <tr>
+    <td>id</td>
+    <td>integer</td>
+    <td>not null, primary key</td>
+  </tr>
+  <tr>
+    <td>created_at</td>
+    <td>datetime</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>updated_at</td>
+    <td>datetime</td>
+    <td>not null</td>
+  </tr>
+</table>
+
+<h2>photo tags</h2>
+<table>
+  <tr>
+    <th>column name</th>
+    <th>data type</th>
+    <th>details</th>
+  </tr>
+  <tr>
+    <td>id</td>
+    <td>integer</td>
+    <td>not null, primary key</td>
+  </tr>
+  <tr>
+    <td>photo_id</td>
+    <td>integer</td>
+    <td>not null, indexed, foreign key</td>
+  </tr>
+  <tr>
+    <td>tag_id</td>
+    <td>integer</td>
+    <td>not null, indexed, foreign key</td>
+  </tr>
+  <tr>
+    <td>created_at</td>
+    <td>datetime</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>updated_at</td>
+    <td>datetime</td>
+    <td>not null</td>
+  </tr>
+</table>
