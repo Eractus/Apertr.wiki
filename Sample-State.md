@@ -1,3 +1,4 @@
+<pre>
 {
   entities: {
     photos: {
@@ -50,3 +51,4 @@
     }
   }
 }
+</pre>
