@@ -2,11 +2,14 @@
 
 <h2>General</h2>
 <ul>
-  <li>App</li>
+  <li>Root</li>
     <ul>
-      <li>NavBar</li>
-      <li>MainPage (all other Components are rendered inside here</li>
-      <li>Footer</li>
+      <li>App</li>
+        <ul>
+          <li>NavBar (includes SessionButtonsContainer and SessionButtons components for the Session state)</li>
+          <li>MainPage (components other than those of the Session state are rendered here</li>
+          <li>Footer</li>
+        </ul>
     </ul>
 </ul>
 
