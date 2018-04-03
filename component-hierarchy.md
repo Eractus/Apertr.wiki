@@ -97,7 +97,7 @@
   </ul>
 </ul>
 
-![alt text](https://imgur.com/XjX0yXy.png)
+![alt text](https://imgur.com/BwGU2TE.png)
 
 <h2>Album</h2>
 
