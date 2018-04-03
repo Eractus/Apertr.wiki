@@ -48,7 +48,7 @@
 <h2>User (logged in home/splash page)</h2>
 
 <ul>
-  <li>ProfileIndexContainer and PostIndex</li>
+  <li>ProfileIndexContainer and PhotoIndex</li>
   <ul>
     <li>Route: /#/users/:userId</li>
     <li>State: photos, users</li>
