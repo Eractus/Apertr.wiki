@@ -47,6 +47,21 @@
 
 <h2>User (logged in home/splash page)</h2>
 
+<ul>
+  <li>ProfileIndexContainer and PostIndex</li>
+  <ul>
+    <li>Route: /#/users/:userId</li>
+    <li>State: photos, users</li>
+    <li>Components:</li>
+    <ul>
+      <li>PhotoIndexItem</li>
+      <ul>
+        <li>State: photos[:id], users[:id]</li>
+      </ul>
+    </ul>
+  </ul>
+</ul>
+
 ![alt text](https://imgur.com/CZK99QJ.png)
 
 <h2>Photos&Tags</h2>
