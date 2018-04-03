@@ -37,14 +37,14 @@
 </ul>
 <h3>tags</h3>
 <ul>
-  <li>POST /api/photos/:photo_id/tags - add a tag</li>
-  <li>DELETE /api/photos/:photo_id/tags - remove a tag</li>
+  <li>POST /api/tags - create a tag</li>
+  <li>DELETE /api/tags/:id - remove a tag</li>
 </ul>
 
 <h3>photo_tags</h3>
 <ul>
-  <li>POST  - add a tag</li>
-  <li>DELETE  - remove a tag</li>
+  <li>POST /api/photos/:photo_id/tags - add a tag to a photo</li>
+  <li>DELETE /api/photos/:photo_id/tags/:id - remove a tag from a photo</li>
 </ul>
 
 <hr>
