@@ -14,6 +14,7 @@
 </ul>
 
 ![alt text](https://imgur.com/CSCOyyo.png)
+
 <h2>NavBar</h2>
 <ul>
   <li>Navbar</li>
