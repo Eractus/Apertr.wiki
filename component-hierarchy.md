@@ -43,7 +43,7 @@
 
 <h2>User</h2>
 
-![alt text](https://imgur.com/VJbNg5f.png)
+![alt text](https://imgur.com/XYTdgCY.png)
 
 <h2>Photos&Tags</h2>
 
