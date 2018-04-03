@@ -3,26 +3,6 @@
 <pre>
 {
   entities: {
-    photos: {
-      1: {
-        id: 1,
-        userId: 8,
-        albumId: 5,
-        imgUrl: "http://somesite.com/somepath/somephoto.png"
-      },
-      2: {
-        id: 2,
-        userId: 18,
-        albumId: 5,
-        imgUrl: "http://someothersite.com/someotherpath/someotherphoto.png"
-      },
-      3: {
-        id: 3,
-        userId: 118,
-        albumId: 5,
-        imgUrl: "http://yetanothersite.com/yetanotherpath/yetanotherphoto.png"
-      }
-    },
     users: {
       8: {
         id: 8,
@@ -36,8 +16,85 @@
       },
       118: {
         id: 118,
-        username: "portrait_specialist",
+        username: "landscape specialist",
         profilePicUrl: "http://somewebsitewithprofilepics/path118/pic.png"
+      }
+    }
+    photos: {
+      1: {
+        id: 1,
+        title: "iceland aurora borealis",
+        description: "lights over thingvellir national park",
+        userId: 8,
+        albumId: 5,
+        imgUrl: "http://somesite.com/somepath/somephoto.png"
+      },
+      2: {
+        id: 2,
+        title: "aspen maroon bells",
+        description: "crappy weather and lack of tripod made for a mediocre photo"
+        userId: 18,
+        albumId: 15,
+        imgUrl: "http://someothersite.com/someotherpath/someotherphoto.png"
+      },
+      3: {
+        id: 3,
+        title: "twilight",
+        description: "makena beach",
+        userId: 118,
+        albumId: 25,
+        imgUrl: "http://yetanothersite.com/yetanotherpath/yetanotherphoto.png"
+      }
+    },
+    albums: {
+      5: {
+        id: 5,
+        title: "iceland 2016",
+        description: "winter is no joke in the frigid scandinavian island",
+        ownerId: 8
+      }
+      15: {
+        id: 15,
+        title: "denver 2014",
+        description: "a very green city during late summer/early autumn",
+        ownerId: 18
+      }
+      25: {
+        id: 25,
+        title: "maui 2014",
+        description: "there is no wrong time to visit this hawaiian island",
+        ownerId: 118
+      }
+    }
+    tags: {
+      4: {
+        id: 4,
+        word: "aurora"
+      }
+      5: {
+        id: 5,
+        word: "mountain"
+      }
+      6: {
+        id: 6,
+        word: "beach"
+      }
+    }
+    photo_tags: {
+      10: {
+        id: 10,
+        photoId: 1,
+        tagId: 4
+      }
+      11: {
+        id: 11,
+        photoId: 2,
+        tagId: 5
+      }
+      12: {
+        id: 12,
+        photoId: 3,
+        tagId: 6
       }
     }
   },
