@@ -47,7 +47,7 @@
 
 <h2>Photos&Tags</h2>
 
-![alt text](https://imgur.com/rC7Tzbs.png)
+![alt text](https://imgur.com/xywCx1C.png)
 
 ![alt text](https://imgur.com/XjX0yXy.png)
 
