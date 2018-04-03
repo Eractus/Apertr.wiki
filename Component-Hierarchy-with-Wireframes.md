@@ -1,1 +1,0 @@
-Component hierarchy with wireframes
