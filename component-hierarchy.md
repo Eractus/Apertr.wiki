@@ -41,7 +41,7 @@
 
 ![alt text](https://imgur.com/cG5P1G9.png)
 
-<h2>User</h2>
+<h2>User (logged in home/splash page)</h2>
 
 ![alt text](https://imgur.com/XYTdgCY.png)
 
