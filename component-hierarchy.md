@@ -70,6 +70,21 @@
 
 ![alt text](https://imgur.com/xywCx1C.png)
 
+<ul>
+  <li>PhotoShowContainer and PhotoShow </li>
+  <ul>
+    <li>Route: /#/photos</li>
+    <li>State: photos</li>
+    <li>Components:</li>
+    <ul>
+      <li>PhotoIndexItem</li>
+        <ul>
+          <li>State: photo[:id]</li>
+        </ul>
+    </ul>
+  </ul>
+</ul>
+
 ![alt text](https://imgur.com/XjX0yXy.png)
 
 <h2>Album</h2>
