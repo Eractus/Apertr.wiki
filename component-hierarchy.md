@@ -20,8 +20,10 @@
       <li>Components</li>
         <ul>
           <li>Search bar (searches tag words to render photo items</li>
-          <li>MainPage (components other than those of the Session state are rendered here</li>
-          <li>Footer</li>
+          <li>SessionButtonContainer & SessionButton</li>
+            <ul>
+              <li>State: session</li>
+            </ul>
         </ul>
     </ul>
 </ul>
