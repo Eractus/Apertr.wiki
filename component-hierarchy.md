@@ -13,6 +13,8 @@
     </ul>
 </ul>
 
+![alt text](https://imgur.com/CSCOyyo.png)
+
 <h2>NavBar</h2>
 <ul>
   <li>Navbar</li>
@@ -27,10 +29,6 @@
         </ul>
     </ul>
 </ul>
-
-<h2>Splash/landing page</h2>
-
-![alt text](https://imgur.com/CSCOyyo.png)
 
 <h2>Session</h2>
 <ul>
