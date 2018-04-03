@@ -53,5 +53,5 @@
 
 <h2>Album</h2>
 
-![alt text](https://imgur.com/mhIU0cg.png)
+![alt text](https://imgur.com/EjKwp9x.png)
 
