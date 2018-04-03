@@ -53,7 +53,20 @@
 ![alt text](https://imgur.com/XYTdgCY.png)
 
 <h2>Photos&Tags</h2>
-
+<ul>
+  <li>PhotoIndexContainer and PhotoIndex </li>
+  <ul>
+    <li>Route: /#/photos</li>
+    <li>State: photos</li>
+    <li>Components:</li>
+    <ul>
+      <li>PhotoIndexItem</li>
+        <ul>
+          <li>State: photo[:id]</li>
+        </ul>
+    </ul>
+  </ul>
+</ul>
 ![alt text](https://imgur.com/xywCx1C.png)
 
 ![alt text](https://imgur.com/XjX0yXy.png)
