@@ -21,7 +21,11 @@
     <ul>
       <li>Components</li>
         <ul>
-          <li>Search bar (searches tag words to render appropriate photo index items)</li>
+          <li>TagsSearch (Search bar)</li>
+            <ul>
+              <li>Route: /#/
+              <li>State: ui</li>
+            </ul>
           <li>SessionButtonContainer & SessionButton</li>
             <ul>
               <li>State: session</li>
@@ -42,13 +46,6 @@
 ![alt text](https://imgur.com/cG5P1G9.png)
 
 <h2>User (logged in home/splash page)</h2>
-<ul>
-  <li>TagsSearch (Search bar)</li>
-    <ul>
-      <li>Route: /#/
-      <li>State: ui</li>
-    </ul>
-</ul>
 
 ![alt text](https://imgur.com/CZK99QJ.png)
 
