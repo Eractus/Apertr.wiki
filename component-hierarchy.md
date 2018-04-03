@@ -1,12 +1,25 @@
-<h1>Apertr Component Hierarchy</h1>
+<h1>Apertr Component Hierarchy with Wireframes</h1>
 
-<h2>General</h2>
+<h2>Functional Component Hierarchy</h2>
 <ul>
   <li>Root</li>
     <ul>
       <li>App</li>
         <ul>
           <li>NavBar (includes SessionButtonsContainer and SessionButtons components for the Session state)</li>
+          <li>MainPage (components other than those of the Session state are rendered here</li>
+          <li>Footer</li>
+        </ul>
+    </ul>
+</ul>
+
+<h2>NavBar</h2>
+<ul>
+  <li>Navbar</li>
+    <ul>
+      <li>Components</li>
+        <ul>
+          <li>Search bar (searches tag words to render photo items</li>
           <li>MainPage (components other than those of the Session state are rendered here</li>
           <li>Footer</li>
         </ul>
