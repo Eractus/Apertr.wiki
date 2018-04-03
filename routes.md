@@ -51,6 +51,8 @@
   <li>/users/:userId - user profile</li>
   <li>/photos/new - upload new photo</li>
   <li>/photos/:photoId - photo show</li>
+  <li>/photos/:photoId/edit - edit a photo</li>
   <li>/albums/new - create new album</li>
-  <li>/albums/:albumId - album show</li>
+  <li>/albums/:albumId/ - album show</li>
+  <li>/albums/:albumId/edit - edit an album</li>
 </ul>
