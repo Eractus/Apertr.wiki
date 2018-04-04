@@ -62,6 +62,16 @@
     <td>not null, primary key</td>
   </tr>
   <tr>
+    <td>title</td>
+    <td>string</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>description</td>
+    <td>string</td>
+    <td>not null</td>
+  </tr>
+  <tr>
     <td>user_id</td>
     <td>integer</td>
     <td>not null, indexed, foreign key</td>
