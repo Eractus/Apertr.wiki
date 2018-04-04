@@ -91,11 +91,11 @@
     <ul>
       <li>CommentIndexItem</li>
         <ul>
-          <li>State: comment[:id], users[:id]</li>
+          <li>State: comments[:id], users[:id]</li>
         </ul>
       <li>TagIndexItem</li>
         <ul>
-          <li>State: tag[:id]</li>
+          <li>State: tags[:id]</li>
         </ul>
     </ul>
   </ul>
@@ -107,3 +107,17 @@
 
 ![alt text](https://imgur.com/EjKwp9x.png)
 
+<ul>
+  <li>AlbumShowContainer, UserShow, and PhotoIndex </li>
+  <ul>
+    <li>Route: /#/albums/:albumId</li>
+    <li>State: albums[:id], users[:id], photos</li>
+    <li>Components:</li>
+    <ul>
+      <li>PhotoIndexItem</li>
+        <ul>
+          <li>State: photos[:id]</li>
+        </ul>
+    </ul>
+  </ul>
+</ul>
