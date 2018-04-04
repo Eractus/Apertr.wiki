@@ -13,8 +13,6 @@
     </ul>
 </ul>
 
-![alt text](https://imgur.com/CSCOyyo.png)
-
 <h2>NavBar</h2>
 <ul>
   <li>Navbar</li>
@@ -33,6 +31,8 @@
         </ul>
     </ul>
 </ul>
+
+![alt text](https://imgur.com/CSCOyyo.png)
 
 <h2>Session</h2>
 <ul>
@@ -104,9 +104,6 @@
 ![alt text](https://imgur.com/BwGU2TE.png)
 
 <h2>Album</h2>
-
-![alt text](https://imgur.com/EjKwp9x.png)
-
 <ul>
   <li>AlbumShowContainer, UserShow, and PhotoIndex </li>
   <ul>
@@ -121,3 +118,5 @@
     </ul>
   </ul>
 </ul>
+
+![alt text](https://imgur.com/EjKwp9x.png)
