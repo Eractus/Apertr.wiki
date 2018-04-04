@@ -7,16 +7,19 @@
       8: {
         id: 8,
         username: "northern_lights_enthusiast",
+        email: "user8@lotsofusers.com",
         profilePicUrl: "http://somewebsitewithprofilepics/path8/pic.png"
       }
       18: {
         id: 18,
         username: "anything_nature",
+        email: "user18@lotsofusers.com",
         profilePicUrl: "http://somewebsitewithprofilepics/path18/pic.png"
       },
       118: {
         id: 118,
         username: "landscape specialist",
+        email: "user118@lotsofusers.com",
         profilePicUrl: "http://somewebsitewithprofilepics/path118/pic.png"
       }
     }
