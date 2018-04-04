@@ -137,6 +137,45 @@
   </tr>
 </table>
 
+<h2>comments</h2>
+<table>
+  <tr>
+    <th>column name</th>
+    <th>data type</th>
+    <th>details</th>
+  </tr>
+  <tr>
+    <td>id</td>
+    <td>integer</td>
+    <td>not null, primary key</td>
+  </tr>
+  <tr>
+    <td>description</td>
+    <td>string</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>user_id</td>
+    <td>integer</td>
+    <td>not null, indexed, foreign key</td>
+  </tr>
+  <tr>
+    <td>photo_id</td>
+    <td>integer</td>
+    <td>not null, indexed, foreign key</td>
+  </tr>
+  <tr>
+    <td>created_at</td>
+    <td>datetime</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>updated_at</td>
+    <td>datetime</td>
+    <td>not null</td>
+  </tr>
+</table>
+
 <h2>tags</h2>
 <table>
   <tr>
