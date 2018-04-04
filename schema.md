@@ -121,7 +121,7 @@
     <td>not null</td>
   </tr>
   <tr>
-    <td>user_id</td>
+    <td>owner_id</td>
     <td>integer</td>
     <td>not null, indexed, foreign key</td>
   </tr>
