@@ -64,7 +64,7 @@
 
 ![alt text](https://imgur.com/CZK99QJ.png)
 
-<h2>Photos&Tags</h2>
+<h2>Photos and Tags</h2>
 <ul>
   <li>PhotoIndexContainer and PhotoIndex </li>
   <ul>
