@@ -83,15 +83,19 @@
 ![alt text](https://imgur.com/xywCx1C.png)
 
 <ul>
-  <li>PhotoShowContainer and PhotoShow </li>
+  <li>PhotoShowContainer, PhotoShow, CommentsIndex, and TagIndex </li>
   <ul>
-    <li>Route: /#/photos</li>
-    <li>State: photos</li>
+    <li>Route: /#/photos/:photoId</li>
+    <li>State: photos[:id], users[:id], comments, tags</li>
     <li>Components:</li>
     <ul>
-      <li>PhotoIndexItem</li>
+      <li>CommentIndexItem</li>
         <ul>
-          <li>State: photo[:id]</li>
+          <li>State: comment[:id], users[:id]</li>
+        </ul>
+      <li>TagIndexItem</li>
+        <ul>
+          <li>State: tag[:id]</li>
         </ul>
     </ul>
   </ul>
