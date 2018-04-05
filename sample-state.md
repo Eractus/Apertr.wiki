@@ -6,19 +6,22 @@
     users: {
       8: {
         id: 8,
-        username: "northern_lights_enthusiast",
+        first_name: "Danny"
+        last_name: "Peng"
         email: "user8@lotsofusers.com",
         profilePicUrl: "http://somewebsitewithprofilepics/path8/pic.png"
       },
       18: {
         id: 18,
-        username: "anything_nature",
+        first_name: "Gabriel"
+        last_name: "Talavera"
         email: "user18@lotsofusers.com",
         profilePicUrl: "http://somewebsitewithprofilepics/path18/pic.png"
       },
       118: {
         id: 118,
-        username: "landscape specialist",
+        first_name: "Herbert"
+        last_name: "Pan"
         email: "user118@lotsofusers.com",
         profilePicUrl: "http://somewebsitewithprofilepics/path118/pic.png"
       }
