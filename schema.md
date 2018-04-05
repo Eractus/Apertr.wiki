@@ -13,9 +13,14 @@
     <td>not null, primary key</td>
   </tr>
   <tr>
-    <td>username</td>
+    <td>first_name</td>
     <td>string</td>
-    <td>not null, indexed</td>
+    <td>not null</td>
+  </tr>
+  <tr>
+    <td>last_name</td>
+    <td>string</td>
+    <td>not null</td>
   </tr>
   <tr>
     <td>email</td>
