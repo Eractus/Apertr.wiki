@@ -30,7 +30,7 @@
   <tr>
     <td>profile_pic_url</td>
     <td>string</td>
-    <td>not null</td>
+    <td></td>
   </tr>
   <tr>
     <td>password_digest</td>
