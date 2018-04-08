@@ -84,7 +84,7 @@
   <tr>
     <td>album_id</td>
     <td>integer</td>
-    <td>not null, indexed, foreign key</td>
+    <td>indexed, foreign key</td>
   </tr>
   <tr>
     <td>img_url</td>
