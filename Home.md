@@ -2,7 +2,7 @@
 
 <h1>Apertr Design Documents</h1>
 
-<a href="https://github.com/Eractus/Apertr/wiki" >Apertr Live</a>
+<a href="https://apertr.herokuapp.com/#/" >Apertr Live</a>
 
 <ul>
   <li><a href="https://github.com/Eractus/Apertr/wiki/mvp-list" >MVP List</a></li>
